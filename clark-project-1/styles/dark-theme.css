@@ -1,0 +1,34 @@
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --paper: #141b17;
+    --paper-deep: #202b25;
+    --ink: #f2f2e8;
+    --ink-soft: #b7c1b8;
+    --forest: #243b31;
+    --forest-deep: #101c16;
+    --line: rgba(242, 242, 232, 0.2);
+    --line-light: rgba(242, 242, 232, 0.22);
+  }
+
+  .hero h1 em,
+  .error-page h1 em,
+  .text-link:hover,
+  .site-nav a:not(.site-nav__contact):hover,
+  .back-to-top:hover {
+    color: var(--lime);
+  }
+
+  .project-card__visual {
+    color: #19231e;
+  }
+
+  .project-card__visual-label,
+  .project-card__visual-index {
+    color: #19231e;
+  }
+
+  .project-card__visual-mark {
+    color: #1d332b;
+  }
+}
