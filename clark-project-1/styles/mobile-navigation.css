@@ -1,0 +1,7 @@
+@media (max-width: 640px) {
+  .site-nav a {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+  }
+}
