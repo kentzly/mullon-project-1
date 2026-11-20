@@ -1,0 +1,9 @@
+# Operating-system metadata
+.DS_Store
+Thumbs.db
+
+# Editors and local caches
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
