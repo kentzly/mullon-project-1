@@ -1,0 +1,97 @@
+@page {
+  margin: 16mm;
+}
+
+@media print {
+  :root {
+    --paper: #ffffff;
+    --paper-deep: #f1f1ec;
+    --ink: #111813;
+    --ink-soft: #39443d;
+    --line: rgba(17, 24, 19, 0.24);
+  }
+
+  body {
+    background: #fff;
+    color: #111813;
+    font-size: 10pt;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .site-header .site-nav,
+  .skip-link,
+  .hero__actions,
+  .hero__footnote a,
+  .back-to-top,
+  .contact__stamp {
+    display: none !important;
+  }
+
+  .page-shell,
+  .site-header {
+    width: 100%;
+  }
+
+  .site-header {
+    min-height: 48px;
+  }
+
+  .hero {
+    min-height: 0;
+    grid-template-columns: 1fr 0.65fr;
+    padding-block: 28px 42px;
+  }
+
+  .hero-art {
+    min-height: 230px;
+  }
+
+  .hero-art__sun {
+    width: 130px;
+  }
+
+  .section {
+    padding-block: 36px;
+    break-inside: avoid;
+  }
+
+  .section--skills,
+  .contact {
+    background: #f1f1ec !important;
+    color: #111813 !important;
+  }
+
+  .section-title--light,
+  .skill-card h3,
+  .contact h2 {
+    color: #111813 !important;
+  }
+
+  .skills-intro__text,
+  .skill-card p,
+  .section-rail--light,
+  .contact__copy,
+  .contact__placeholder {
+    color: #39443d !important;
+  }
+
+  .skill-list,
+  .project-card,
+  .next-project {
+    break-inside: avoid;
+  }
+
+  .contact {
+    min-height: 0;
+    padding: 35px;
+  }
+
+  .contact .section-rail {
+    display: none;
+  }
+
+  .site-footer {
+    min-height: 50px;
+  }
+}
