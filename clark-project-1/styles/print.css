@@ -44,11 +44,8 @@
   }
 
   .hero-art {
-    min-height: 230px;
-  }
-
-  .hero-art__sun {
-    width: 130px;
+    height: 300px;
+    min-height: 0;
   }
 
   .section {

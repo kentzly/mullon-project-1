@@ -1,3 +1,3 @@
 # Site assets
 
-`portfolio-mark.svg` is the small monogram used as the site favicon. The hero artwork is made with CSS rather than a stock or synthetic portrait, so the page does not imply that an abstract illustration is Mullon’s photograph. Add an actual profile image here only if you want one, then update `index.html` with its relative path and alternative text.
+`portfolio-mark.svg` is the small monogram used as the site favicon. `mullon-clark-portrait.jpg` is the portrait Mullon supplied for the portfolio hero; it is an optimized 1200 × 1594 JPEG that preserves the original aspect ratio. Replace the image only if you want to use a different portrait, and keep the `alt` text in `index.html` accurate.
