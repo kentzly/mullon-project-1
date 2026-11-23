@@ -1,6 +1,6 @@
-# Personal Portfolio — `clark-project-1`
+# Clark Kent Mullon — Personal Portfolio
 
-A small static portfolio built with semantic HTML and CSS. The site is dependency-free and organized for the assignment: `index.html`, `styles/`, and `assets/`.
+A small static portfolio built with semantic HTML and CSS in the assignment folder `clark-project-1`. The site is dependency-free and organized for the assignment: `index.html`, `styles/`, and `assets/`.
 
 ## Run locally
 
