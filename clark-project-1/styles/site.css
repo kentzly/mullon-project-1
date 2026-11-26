@@ -832,7 +832,7 @@ a:focus-visible {
   font-size: 14px;
 }
 
-.contact__placeholder {
+.contact__link {
   width: fit-content;
   display: flex;
   align-items: center;
@@ -842,9 +842,10 @@ a:focus-visible {
   border: 1px solid var(--line-light);
   color: rgba(245, 243, 234, 0.78);
   font-size: 11px;
+  text-decoration: none;
 }
 
-.contact__placeholder span {
+.contact__link span {
   color: var(--lime);
 }
 
@@ -1190,7 +1191,7 @@ a:focus-visible {
     font-size: 13px;
   }
 
-  .contact__placeholder {
+  .contact__link {
     font-size: 10px;
   }
 
@@ -1230,7 +1231,7 @@ a:focus-visible {
     max-width: 175px;
   }
 
-  .contact__placeholder {
+  .contact__link {
     align-items: flex-start;
   }
 }

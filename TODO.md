@@ -1,4 +1,4 @@
-# TODO — Mullon Clark Personal Portfolio
+# TODO — Clark Kent Mullon Personal Portfolio
 
 ## HTML/CSS portfolio and assignment folder — complete (first draft)
 - “Design and develop your own personal portfolio website using HTML and CSS.”
@@ -6,8 +6,8 @@
 - Implemented under `clark-project-1/` with `index.html`, `styles/site.css`, and `assets/portfolio-mark.svg`.
 
 ## Approved portfolio sections and contact personalization — in progress
-- The approved project outline includes a profile section introducing Mullon Clark and the portfolio’s purpose; an about section with adaptable personal background content; a skills section presenting relevant skills clearly; a projects section showcasing selected work; and a contact section with clear contact details or links, in a responsive layout.
-- Profile, About, learning areas, project showcase, and responsive layouts are present. The contact section clearly prompts Mullon to replace its placeholder with a preferred email address or social profile; the real contact method is not yet supplied.
+- The approved project outline includes a profile section introducing Clark Kent Mullon and the portfolio’s purpose; an about section with adaptable personal background content; a skills section presenting relevant skills clearly; a projects section showcasing selected work; and a contact section with clear contact details or links, in a responsive layout.
+- Profile, About, learning areas, project showcase, and responsive layouts are present. The contact section links to the email address supplied for this portfolio. The biography and project details remain adaptable first-draft copy.
 
 ## GitHub source repository and development history — open
 - “Initialize a Git repository in your project directory.”

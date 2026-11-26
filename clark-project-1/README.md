@@ -12,4 +12,4 @@ python3 -m http.server 3000
 
 ## Update the content
 
-Edit `index.html` to replace the adaptable first-draft biography, learning areas, project copy, and contact prompt with your own verified details. The contact section intentionally asks for a real email or profile link rather than inventing one. Replace `assets/portfolio-mark.svg` if you want a different mark or profile image.
+Edit `index.html` to replace the adaptable first-draft biography, learning areas, project copy, or contact details with verified updates. The contact section links to the email address supplied for this portfolio; replace it if you prefer a different public contact method. Replace `assets/portfolio-mark.svg` if you want a different mark or profile image.
